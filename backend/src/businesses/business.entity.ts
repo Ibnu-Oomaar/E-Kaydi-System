@@ -1,4 +1,3 @@
-
 import {
   Column,
   CreateDateColumn,
@@ -57,21 +56,21 @@ export class BusinessEntity {
   business_phone: string ;
 
   @Column({ type: 'text', nullable: true })
-  business_address: string ;
+  business_address: string;
 
   // Business License Information
 
   @Column({ type: 'varchar', length: 100, nullable: true })
-  license_number: string | null;
+  license_number: string ;
 
   @Column({ type: 'varchar', length: 500, nullable: true })
-  license_document: string | null;
+  license_document: string ;
 
   @Column({ type: 'date', nullable: true })
-  license_issued_at: Date | null;
+  license_issued_at: Date ;
 
   @Column({ type: 'date', nullable: true })
-  license_expires_at: Date | null;
+  license_expires_at: Date ;
 
   @Column({
     type: 'enum',
