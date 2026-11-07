@@ -6,6 +6,7 @@ import ormconfig from "@app/ormconfig";
 import { TypeOrmModule } from "@nestjs/typeorm";
 import { UsersModule } from "./users/user.module";
 import { BusinessesModule } from "./businesses/business.module";
+import { JwtAuthGuard } from "./users/guards/jwt-auth.guard";
 
 
 
@@ -25,6 +26,8 @@ export const { ObserveModule, ObserveInstrument } = createObserveModule();
     BusinessesModule,
   ],
   controllers: [AppController],
-  providers: [AppService],
+  providers: [AppService , JwtAuthGuard],
 })
-export class AppModule {}
+export class AppModule {
+  
+}
